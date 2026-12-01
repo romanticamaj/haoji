@@ -15,7 +15,7 @@
     "screenshots": "vite build && playwright test -c playwright.screens.config.ts"
   },
   "dependencies": {
-    "lucide-react": "^1.72.0",
+    "lucide-react": "^1.83.0",
     "qrcode": "^1.5.4",
     "react": "~19.1.0",
     "react-dom": "~19.1.0"
